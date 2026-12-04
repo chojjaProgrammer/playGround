@@ -8,11 +8,18 @@
 
 ## Contents
 
-- **Database** — SQL 쿼리, 데이터베이스 실습 및 ERD
+- **Database** — [데이터베이스 수업 팀 7](school/database-course/db-team-7)에서 MySQL 스키마, 테스트 데이터, ERD 및 Flask 조회 API를 확인할 수 있습니다.
 - **Algorithms** — 간단한 알고리즘 구현과 문제 풀이 실험
 - **Languages** — Java, Python, C 등 프로그래밍 언어 학습
 - **Experiments** — 새로운 기술, 라이브러리 및 도구 테스트
 - **Miscellaneous** — 개인적인 코드 조각과 기타 실습 자료
+
+## 프로젝트 모음
+
+| 프로젝트 | 보관된 소스 | 원본 저장소 |
+| --- | --- | --- |
+| Pipe Guardian | [projects/pipe-guardian](projects/pipe-guardian) | [min-1225/pipe-guardian](https://github.com/min-1225/pipe-guardian/tree/8a5ee68cc3a9835c4eff92630047a49f1d13caa5) |
+| 커플 가계부 | [projects/budget-web](projects/budget-web) | [min-1225/budget-web](https://github.com/min-1225/budget-web/tree/04c4da1cd48eaeea484b54c3ff97a6e3f6bf6500) |
 
 ## Purpose
 
